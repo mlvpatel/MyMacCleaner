@@ -71,12 +71,13 @@ struct MenuBarView: View {
 
     private var headerSection: some View {
         HStack(spacing: Theme.Spacing.xs) {
-            Image("MenuBarIcon")
+            Image("SidebarLogo")
                 .resizable()
                 .aspectRatio(contentMode: .fit)
                 .frame(width: 20, height: 20)
+                .accessibilityHidden(true)
 
-            Text("MyMacCleaner")
+            Text(Theme.appName)
                 .font(.headline)
 
             Spacer()

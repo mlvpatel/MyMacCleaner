@@ -4,6 +4,8 @@
 
 **A safety-first macOS maintenance app — read-only by design.**
 
+*Shown on your Mac as **Clearglass**. The repository, Xcode project and bundle ID keep the MyMacCleaner name.*
+
 See what's using your disk and memory, inventory local AI/ML and developer-tool
 storage *without touching it*, and move only approved, re-validated items to the
 Trash — always with a receipt.

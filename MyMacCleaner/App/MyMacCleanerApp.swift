@@ -218,11 +218,12 @@ struct AboutSettingsView: View {
 
     var body: some View {
         VStack(spacing: Theme.Spacing.md) {
-            Image(systemName: "sparkles")
-                .font(Theme.Typography.size48)
-                .foregroundStyle(.blue.gradient)
+            Image(nsImage: NSApp.applicationIconImage)
+                .resizable()
+                .frame(width: 64, height: 64)
+                .accessibilityHidden(true)
 
-            Text("MyMacCleaner")
+            Text(Theme.appName)
                 .font(.title.bold())
 
             Text(LFormat("settings.version %@", appVersion))

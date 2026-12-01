@@ -9,6 +9,12 @@ All notable changes to MyMacCleaner will be documented in this file.
 <!-- Types: added, changed, fixed, removed -->
 <!-- DRAFT for 1.0.0: summary of the rewrite since 0.1.3. Edit before release. -->
 
+### Clearglass look
+
+- [changed] The app now appears as **Clearglass** (menu, Dock, About, permission prompts, in-app copy); the project, module and bundle ID stay `MyMacCleaner`
+- [changed] New layered-glass-panes logo for the app icon, sidebar and About pane; the menu bar icon is now a template glyph that macOS tints
+- [changed] Light theme: a cool canvas behind pages so glass cards show depth, a soft lift on fallback glass (macOS 14-15), amber instead of unreadable yellow for warnings and Startup Items, and an accent colour matched to the logo
+
 ### 1.0 rewrite (since 0.1.3)
 
 - [changed] Rebuilt as a safety-first app: privileged shell, `rm`, Empty Trash, memory purge, process termination, app uninstall and cleanup scripts are disabled behind a `SafetyContract` gateway

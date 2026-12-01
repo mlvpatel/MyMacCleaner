@@ -34,7 +34,7 @@
     "performance.coach.sample.partial" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Partial local observation" } } } },
     "performance.coach.sample.truncated" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "A bounded subset was observed" } } } },
     "performance.coach.sample.unavailable" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "A current local observation is unavailable." } } } },
-    "performance.guidance.body" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Use these observations to decide whether to review Activity Monitor or restart an app you choose. MyMacCleaner does not change system memory." } } } },
+    "performance.guidance.body" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Use these observations to decide whether to review Activity Monitor or restart an app you choose. Clearglass does not change system memory." } } } },
     "performance.guidance.title" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Read-only guidance" } } } },
     "performance.memory.active" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Active" } } } },
     "performance.memory.breakdown" : { "localizations" : { "en" : { "stringUnit" : { "state" : "translated", "value" : "Memory observations" } } } },

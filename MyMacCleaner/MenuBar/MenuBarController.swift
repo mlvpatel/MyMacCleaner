@@ -172,14 +172,15 @@ final class MenuBarController: NSObject, ObservableObject {
             button.image = nil
 
         case .icon:
-            // Just the app icon from Assets (colored, not template)
+            // The glass-panes glyph as a template, so macOS tints it for light, dark and highlighted bars
             if let image = NSImage(named: "MenuBarIcon") {
-                image.isTemplate = false  // Keep original colors
+                image.isTemplate = true
                 image.size = NSSize(width: 18, height: 18)  // Proper menu bar size
+                image.accessibilityDescription = Theme.appName
                 button.image = image
             } else {
                 // Fallback to SF Symbol if custom icon not found
-                let image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "MyMacCleaner")
+                let image = NSImage(systemSymbolName: "square.stack.fill", accessibilityDescription: Theme.appName)
                 image?.isTemplate = true
                 button.image = image
             }
