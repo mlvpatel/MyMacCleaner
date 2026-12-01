@@ -3,13 +3,16 @@ import SwiftUI
 // MARK: - App Theme
 
 enum Theme {
-    // MARK: - Colors (Apple Music Dark Style)
+    /// The name users see. The project, module and bundle ID stay MyMacCleaner.
+    static let appName = "Clearglass"
+
+    // MARK: - Colors (light-first Liquid Glass; every colour also reads in Dark)
 
     enum Colors {
-        // Primary colors
-        static let accent = Color.blue
+        // Primary colors: the AccentColor asset, glass blue matching the logo.
+        static let accent = Color.accentColor
         static let accentGradient = LinearGradient(
-            colors: [Color.blue, Color.blue.opacity(0.8)],
+            colors: [Color.accentColor, Color.accentColor.opacity(0.8)],
             startPoint: .topLeading,
             endPoint: .bottomTrailing
         )
@@ -35,16 +38,24 @@ enum Theme {
 
         // Semantic colors
         static let success = Color.green
-        static let warning = Color.yellow
+        static let warning = amber
         static let error = Color.red
         static let info = Color.blue
+
+        /// System yellow is unreadable on a light window: a deeper amber in Light, yellow in Dark.
+        static let amber = Color.adaptive(light: NSColor(srgbRed: 0.80, green: 0.55, blue: 0.0, alpha: 1), dark: .systemYellow)
+
+        /// Cool near-white wash behind Light pages, so glass cards have something to refract.
+        /// Clear in Dark, where the window background already gives glass its depth.
+        static let canvasTop = Color.adaptive(light: NSColor(srgbRed: 0.965, green: 0.973, blue: 1.0, alpha: 1), dark: .clear)
+        static let canvasBottom = Color.adaptive(light: NSColor(srgbRed: 0.918, green: 0.937, blue: 0.980, alpha: 1), dark: .clear)
 
         // Section colors (8 distinct colors)
         static let home = Color.blue                    // Blue
         static let storage = Color.orange               // Orange
         static let memory = Color.purple                // Purple
         static let apps = Color.green                   // Green
-        static let startup = Color.yellow               // Yellow
+        static let startup = amber                      // Amber (yellow in Dark)
         static let ports = Color.cyan                   // Cyan / Light Blue
         static let health = Color.red                   // Red
         static let permissions = Color.indigo           // Indigo
@@ -296,6 +307,13 @@ struct ShadowStyle {
 
 extension Color {
     static let theme = Theme.Colors.self
+
+    /// A colour that follows the window's appearance.
+    static func adaptive(light: NSColor, dark: NSColor) -> Color {
+        Color(nsColor: NSColor(name: nil) { appearance in
+            appearance.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? dark : light
+        })
+    }
 }
 
 // MARK: - Gradient Presets

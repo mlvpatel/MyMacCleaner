@@ -274,7 +274,7 @@ struct SidebarHeader: View {
                 .aspectRatio(contentMode: .fit)
                 .frame(width: 26, height: 26)
 
-            Text("MyMacCleaner")
+            Text(Theme.appName)
                 .font(.headline)
         }
         .frame(maxWidth: .infinity, alignment: .center)
@@ -339,6 +339,13 @@ struct DetailContentView: View {
 
     private var backgroundGradient: some View {
         ZStack {
+            // Light canvas (clear in Dark), then the section tint over it
+            LinearGradient(
+                colors: [Theme.Colors.canvasTop, Theme.Colors.canvasBottom],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+
             // Base gradient with section color
             LinearGradient(
                 colors: [

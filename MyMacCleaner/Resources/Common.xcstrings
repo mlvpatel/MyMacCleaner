@@ -359,7 +359,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "MyMacCleaner will not alter Trash automatically. This view can explain what was found and what needs a reviewed plan."
+            "value": "Clearglass will not alter Trash automatically. This view can explain what was found and what needs a reviewed plan."
           }
         }
       }
@@ -909,7 +909,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files move to the Trash only from this page: you review a plan, approve it, and each item is checked again just before it moves. Home, Disk Cleaner and the other pages only list files, and MyMacCleaner never empties the Trash."
+            "value": "Files move to the Trash only from this page: you review a plan, approve it, and each item is checked again just before it moves. Home, Disk Cleaner and the other pages only list files, and Clearglass never empties the Trash."
           }
         }
       }
@@ -1096,7 +1096,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Some folders could not be read, so this scan left them out. To include them, turn on Full Disk Access for MyMacCleaner in System Settings, then choose Refresh. Permission gaps never make a file eligible to move."
+            "value": "Some folders could not be read, so this scan left them out. To include them, turn on Full Disk Access for Clearglass in System Settings, then choose Refresh. Permission gaps never make a file eligible to move."
           }
         }
       }
@@ -1349,7 +1349,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Another MyMacCleaner window is using receipt history, so past receipts are not shown here. Close that window, then refresh."
+            "value": "Another Clearglass window is using receipt history, so past receipts are not shown here. Close that window, then refresh."
           }
         }
       }
@@ -2427,7 +2427,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Another MyMacCleaner window is using receipt history, so the run did not start. Nothing was moved. Close the other window and try again."
+            "value": "Another Clearglass window is using receipt history, so the run did not start. Nothing was moved. Close the other window and try again."
           }
         }
       }
@@ -2603,7 +2603,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn't read that folder, so it was not added. Check that MyMacCleaner can open it, then try again."
+            "value": "Couldn't read that folder, so it was not added. Check that Clearglass can open it, then try again."
           }
         }
       }
@@ -3153,7 +3153,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This list is read-only. MyMacCleaner moves files only from the Experience, after you review and approve each item."
+            "value": "This list is read-only. Clearglass moves files only from the Experience, after you review and approve each item."
           }
         }
       }

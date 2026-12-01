@@ -122,7 +122,8 @@ extension View {
 
 /// The stand-in for Liquid Glass before macOS 26: a material behind the content and a
 /// separator-colour outline, both readable in Light and Dark. Reduce Transparency swaps the
-/// material for the opaque control background; Increase Contrast thickens the outline.
+/// material for the opaque control background; Increase Contrast thickens the outline. In Light a
+/// soft shadow lifts filled glass off the pale canvas, where a thin material alone barely shows.
 struct GlassFallback<S: InsettableShape>: ViewModifier {
     let shape: S
     /// nil draws no fill (the unfocused search field, unhovered menus).
@@ -132,6 +133,7 @@ struct GlassFallback<S: InsettableShape>: ViewModifier {
 
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
     @Environment(\.colorSchemeContrast) private var contrast
+    @Environment(\.colorScheme) private var colorScheme
 
     func body(content: Content) -> some View {
         content
@@ -142,6 +144,11 @@ struct GlassFallback<S: InsettableShape>: ViewModifier {
                     shape.strokeBorder(outline, lineWidth: contrast == .increased ? 1.5 : 1)
                 }
             }
+            .shadow(color: .black.opacity(liftOpacity), radius: 10, y: 3)
+    }
+
+    private var liftOpacity: Double {
+        colorScheme == .light && material != nil ? 0.06 : 0
     }
 
     private var fill: AnyShapeStyle {

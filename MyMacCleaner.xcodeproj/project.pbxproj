@@ -439,10 +439,10 @@
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "MyMacCleaner reads your Desktop folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
-				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "MyMacCleaner reads your Documents folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
-				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "MyMacCleaner reads your Downloads folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MyMacCleaner. All rights reserved.";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Clearglass reads your Desktop folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Clearglass reads your Documents folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Clearglass reads your Downloads folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Clearglass. All rights reserved.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -484,10 +484,10 @@
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "MyMacCleaner reads your Desktop folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
-				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "MyMacCleaner reads your Documents folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
-				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "MyMacCleaner reads your Downloads folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 MyMacCleaner. All rights reserved.";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Clearglass reads your Desktop folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Clearglass reads your Documents folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Clearglass reads your Downloads folder to show large files and the space they use. It never changes or moves these files, and nothing leaves your Mac.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Clearglass. All rights reserved.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
